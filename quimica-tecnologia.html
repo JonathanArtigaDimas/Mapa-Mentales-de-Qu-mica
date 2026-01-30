@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Relación de la Química con la Tecnología</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <main class="min-h-screen bg-gray-100 p-4 md:p-8">
+        <div class="max-w-6xl mx-auto">
+            <button class="back-btn" onclick="goBack()">
+                ← Volver
+            </button>
+
+            <h1 class="text-4xl font-bold text-gray-800 mb-12 text-center">Relación de la Química con la Tecnología</h1>
+
+            <div class="flex justify-center mb-12">
+                <svg viewBox="0 0 1000 900" class="w-full max-w-5xl h-auto" style="filter: drop-shadow(0 10px 25px rgba(0, 0, 0, 0.15));">
+                    <!-- Líneas de conexión desde el centro -->
+                    <line x1="500" y1="400" x2="500" y2="180" stroke="#ef4444" stroke-width="3" opacity="0.6" />
+                    <line x1="500" y1="400" x2="720" y2="220" stroke="#f59e0b" stroke-width="3" opacity="0.6" />
+                    <line x1="500" y1="400" x2="860" y2="400" stroke="#06b6d4" stroke-width="3" opacity="0.6" />
+                    <line x1="500" y1="400" x2="720" y2="580" stroke="#ec4899" stroke-width="3" opacity="0.6" />
+                    <line x1="500" y1="400" x2="500" y2="620" stroke="#84cc16" stroke-width="3" opacity="0.6" />
+                    <line x1="500" y1="400" x2="280" y2="580" stroke="#06b6d4" stroke-width="3" opacity="0.6" />
+                    <line x1="500" y1="400" x2="140" y2="400" stroke="#3b82f6" stroke-width="3" opacity="0.6" />
+                    <line x1="500" y1="400" x2="280" y2="220" stroke="#8b5cf6" stroke-width="3" opacity="0.6" />
+
+                    <!-- Círculo central -->
+                    <circle cx="500" cy="400" r="120" fill="#1f2937" />
+                    <circle cx="500" cy="400" r="100" fill="#111827" />
+                    <text x="500" y="385" text-anchor="middle" dominant-baseline="middle" font-size="32" font-weight="bold" fill="white">Química y</text>
+                    <text x="500" y="420" text-anchor="middle" dominant-baseline="middle" font-size="32" font-weight="bold" fill="white">Tecnología</text>
+
+                    <!-- Node 1: Nuevos Materiales (Red) -->
+                    <path d="M 500 80 A 70 70 0 0 1 569 130" stroke="#ef4444" stroke-width="8" fill="none" opacity="0.8" />
+                    <circle cx="500" cy="180" r="80" fill="#ef4444" />
+                    <text x="500" y="175" text-anchor="middle" dominant-baseline="middle" font-size="14" font-weight="bold" fill="white">Nuevos</text>
+                    <text x="500" y="195" text-anchor="middle" dominant-baseline="middle" font-size="14" font-weight="bold" fill="white">Materiales</text>
+
+                    <!-- Node 2: Energía (Orange) -->
+                    <path d="M 580 260 A 70 70 0 0 1 640 340" stroke="#f59e0b" stroke-width="8" fill="none" opacity="0.8" />
+                    <circle cx="720" cy="220" r="80" fill="#f59e0b" />
+                    <text x="720" y="215" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="bold" fill="white">Energía y</text>
+                    <text x="720" y="235" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="bold" fill="white">Combustibles</text>
+
+                    <!-- Node 3: Electrónica (Cyan) -->
+                    <path d="M 720 400 A 70 70 0 0 1 750 470" stroke="#06b6d4" stroke-width="8" fill="none" opacity="0.8" />
+                    <circle cx="860" cy="400" r="80" fill="#06b6d4" />
+                    <text x="860" y="395" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="bold" fill="white">Electrónica e</text>
+                    <text x="860" y="415" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="bold" fill="white">Informática</text>
+
+                    <!-- Node 4: Comunicaciones (Pink) -->
+                    <path d="M 720 580 A 70 70 0 0 1 640 660" stroke="#ec4899" stroke-width="8" fill="none" opacity="0.8" />
+                    <circle cx="720" cy="580" r="80" fill="#ec4899" />
+                    <text x="720" y="575" text-anchor="middle" dominant-baseline="middle" font-size="14" font-weight="bold" fill="white">Comunicaciones</text>
+
+                    <!-- Node 5: Sostenibilidad (Lime) -->
+                    <path d="M 500 620 A 70 70 0 0 1 430 660" stroke="#84cc16" stroke-width="8" fill="none" opacity="0.8" />
+                    <circle cx="500" cy="620" r="80" fill="#84cc16" />
+                    <text x="500" y="615" text-anchor="middle" dominant-baseline="middle" font-size="14" font-weight="bold" fill="white">Sostenibilidad</text>
+
+                    <!-- Node 6: Medicina (Cyan) -->
+                    <path d="M 360 540 A 70 70 0 0 1 280 660" stroke="#06b6d4" stroke-width="8" fill="none" opacity="0.8" />
+                    <circle cx="280" cy="580" r="80" fill="#06b6d4" />
+                    <text x="280" y="575" text-anchor="middle" dominant-baseline="middle" font-size="14" font-weight="bold" fill="white">Medicina</text>
+
+                    <!-- Node 7: Industria (Blue) -->
+                    <path d="M 360 400 A 70 70 0 0 1 280 540" stroke="#3b82f6" stroke-width="8" fill="none" opacity="0.8" />
+                    <circle cx="140" cy="400" r="80" fill="#3b82f6" />
+                    <text x="140" y="395" text-anchor="middle" dominant-baseline="middle" font-size="14" font-weight="bold" fill="white">Industria</text>
+
+                    <!-- Node 8: Transporte (Purple) -->
+                    <path d="M 360 260 A 70 70 0 0 1 280 340" stroke="#8b5cf6" stroke-width="8" fill="none" opacity="0.8" />
+                    <circle cx="280" cy="220" r="80" fill="#8b5cf6" />
+                    <text x="280" y="215" text-anchor="middle" dominant-baseline="middle" font-size="14" font-weight="bold" fill="white">Transporte</text>
+                </svg>
+            </div>
+
+            <!-- Detalles de cada nodo -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mt-12">
+                <div class="rounded-lg p-6 shadow-lg" style="border-top: 4px solid #ef4444; background-color: #ffffff;">
+                    <h3 class="text-sm font-bold mb-4" style="color: #ef4444;">Nuevos Materiales</h3>
+                    <ul class="space-y-2">
+                        <li class="text-sm text-gray-700 flex gap-2">
+                            <span style="color: #ef4444;" class="font-bold">•</span>
+                            Polímeros sintéticos
+                        </li>
+                        <li class="text-sm text-gray-700 flex gap-2">
+                            <span style="color: #ef4444;" class="font-bold">•</span>
+                            Aleaciones metálicas
+                        </li>
+                        <li class="text-sm text-gray-700 flex gap-2">
+                            <span style="color: #ef4444;" class="font-bold">•</span>
+                            Semiconductores
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="rounded-lg p-6 shadow-lg" style="border-top: 4px solid #f59e0b; background-color: #ffffff;">
+                    <h3 class="text-sm font-bold mb-4" style="color: #f59e0b;">Energía y Combustibles</h3>
+                    <ul class="space-y-2">
+                        <li class="text-sm text-gray-700 flex gap-2">
+                            <span style="color: #f59e0b;" class="font-bold">•</span>
+                            Energías limpias
+                        </li>
+                        <li class="text-sm text-gray-700 flex gap-2">
+                            <span style="color: #f59e0b;" class="font-bold">•</span>
+                            Baterías avanzadas
+                        </li>
+                        <li class="text-sm text-gray-700 flex gap-2">
+                            <span style="color: #f59e0b;" class="font-bold">•</span>
+                            Combustibles verdes
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="rounded-lg p-6 shadow-lg" style="border-top: 4px solid #06b6d4; background-color: #ffffff;">
+                    <h3 class="text-sm font-bold mb-4" style="color: #06b6d4;">Electrónica e Informática</h3>
+                    <ul class="space-y-2">
+                        <li class="text-sm text-gray-700 flex gap-2">
+                            <span style="color: #06b6d4;" class="font-bold">•</span>
+                            Circuitos integrados
+                        </li>
+                        <li class="text-sm text-gray-700 flex gap-2">
+                            <span style="color: #06b6d4;" class="font-bold">•</span>
+                            Nanomateriales
+                        </li>
+                        <li class="text-sm text-gray-700 flex gap-2">
+                            <span style="color: #06b6d4;" class="font-bold">•</span>
+                            Pantallas LCD/OLED
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="rounded-lg p-6 shadow-lg" style="border-top: 4px solid #ec4899; background-color: #ffffff;">
+                    <h3 class="text-sm font-bold mb-4" style="color: #ec4899;">Comunicaciones</h3>
+                    <ul class="space-y-2">
+                        <li class="text-sm text-gray-700 flex gap-2">
+                            <span style="color: #ec4899;" class="font-bold">•</span>
+                            Fibra óptica
+                        </li>
+                        <li class="text-sm text-gray-700 flex gap-2">
+                            <span style="color: #ec4899;" class="font-bold">•</span>
+                            Dispositivos inalámbricos
+                        </li>
+                        <li class="text-sm text-gray-700 flex gap-2">
+                            <span style="color: #ec4899;" class="font-bold">•</span>
+                            Sensores avanzados
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="rounded-lg p-6 shadow-lg" style="border-top: 4px solid #84cc16; background-color: #ffffff;">
+                    <h3 class="text-sm font-bold mb-4" style="color: #84cc16;">Sostenibilidad</h3>
+                    <ul class="space-y-2">
+                        <li class="text-sm text-gray-700 flex gap-2">
+                            <span style="color: #84cc16;" class="font-bold">•</span>
+                            Reducción de residuos
+                        </li>
+                        <li class="text-sm text-gray-700 flex gap-2">
+                            <span style="color: #84cc16;" class="font-bold">•</span>
+                            Emisiones limpias
+                        </li>
+                        <li class="text-sm text-gray-700 flex gap-2">
+                            <span style="color: #84cc16;" class="font-bold">•</span>
+                            Procesos verdes
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="rounded-lg p-6 shadow-lg" style="border-top: 4px solid #06b6d4; background-color: #ffffff;">
+                    <h3 class="text-sm font-bold mb-4" style="color: #06b6d4;">Medicina</h3>
+                    <ul class="space-y-2">
+                        <li class="text-sm text-gray-700 flex gap-2">
+                            <span style="color: #06b6d4;" class="font-bold">•</span>
+                            Fármacos avanzados
+                        </li>
+                        <li class="text-sm text-gray-700 flex gap-2">
+                            <span style="color: #06b6d4;" class="font-bold">•</span>
+                            Implantes médicos
+                        </li>
+                        <li class="text-sm text-gray-700 flex gap-2">
+                            <span style="color: #06b6d4;" class="font-bold">•</span>
+                            Diagnósticos
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="rounded-lg p-6 shadow-lg" style="border-top: 4px solid #3b82f6; background-color: #ffffff;">
+                    <h3 class="text-sm font-bold mb-4" style="color: #3b82f6;">Industria</h3>
+                    <ul class="space-y-2">
+                        <li class="text-sm text-gray-700 flex gap-2">
+                            <span style="color: #3b82f6;" class="font-bold">•</span>
+                            Procesos optimizados
+                        </li>
+                        <li class="text-sm text-gray-700 flex gap-2">
+                            <span style="color: #3b82f6;" class="font-bold">•</span>
+                            Catalizadores
+                        </li>
+                        <li class="text-sm text-gray-700 flex gap-2">
+                            <span style="color: #3b82f6;" class="font-bold">•</span>
+                            Síntesis selectiva
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="rounded-lg p-6 shadow-lg" style="border-top: 4px solid #8b5cf6; background-color: #ffffff;">
+                    <h3 class="text-sm font-bold mb-4" style="color: #8b5cf6;">Transporte</h3>
+                    <ul class="space-y-2">
+                        <li class="text-sm text-gray-700 flex gap-2">
+                            <span style="color: #8b5cf6;" class="font-bold">•</span>
+                            Autos eléctricos
+                        </li>
+                        <li class="text-sm text-gray-700 flex gap-2">
+                            <span style="color: #8b5cf6;" class="font-bold">•</span>
+                            Combustibles eco
+                        </li>
+                        <li class="text-sm text-gray-700 flex gap-2">
+                            <span style="color: #8b5cf6;" class="font-bold">•</span>
+                            Materiales ligeros
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Conclusión -->
+            <div class="bg-white p-8 rounded-lg shadow-lg mt-12">
+                <h2 class="text-2xl font-bold text-gray-800 mb-4">Sinergia Química-Tecnología</h2>
+                <p class="text-gray-700 mb-3">
+                    La química y la tecnología están inextricablemente ligadas. Mientras que la química proporciona el conocimiento de cómo funcionan los materiales y procesos, la tecnología permite aplicar ese conocimiento para crear soluciones innovadoras.
+                </p>
+                <p class="text-gray-700">
+                    Desde el desarrollo de nuevos materiales hasta la creación de dispositivos electrónicos complejos, la combinación de química y tecnología impulsa la innovación en prácticamente todas las industrias modernas.
+                </p>
+            </div>
+        </div>
+    </main>
+
+    <script src="index.js"></script>
+</body>
+</html>
